@@ -1,5 +1,10 @@
 # WildlifeCorridorAssessment.py
 
+![QGIS](https://img.shields.io/badge/QGIS-3.28%2B%20%7C%203.44%20LTR-589632?logo=qgis&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10%2B%20(QGIS%20Bundled)-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)
+![Dependencies](https://img.shields.io/badge/External%20Dependencies-None-brightgreen)
+
 QGIS Processing Toolbox Skript zur automatisierten Bewertung wildökologischer Korridore entlang modellierter Migrationsachsen (**LCP / NLCC**).
 
 Das Werkzeug baut auf den Ergebnissen des vorgelagerten Skripts *„Modellierung funktionaler Habitat-Korridore in QGIS (Linkage Pathways – Gruppierte Kerngebiete)“* auf und bewertet die räumliche Durchlässigkeit sowie die reale Korridorbreite unter Berücksichtigung von Siedlungsbarrieren.
