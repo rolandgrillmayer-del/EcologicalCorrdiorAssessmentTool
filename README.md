@@ -158,3 +158,10 @@ Fertig: 5 LCP-Segmente (1 wegen Siedlungsschnitt als undurchlässig eingestuft) 
 - **Koordinatensystem:** Unterschiedliche CRS zwischen LCP, NLCC und Siedlungsumhüllender werden intern transformiert. Für verlässliche Meterwerte sollte das NLCC-Raster in einem projizierten metrischen CRS vorliegen.
 - **Siedlungs-Override:** Die Barrieren-Prüfung greift ausschließlich bei Schnitt der **LCP-Achse** mit `INPUT_SETTLEMENT`.
 - **Abbildungen:** Die erzeugten Diagramme (Ablaufdiagramm & Algorithmus-Prinzip) können bei Bedarf in einem Ordner `docs/` abgelegt und hier über `![Ablaufdiagramm](docs/ablaufdiagramm.png)` eingebunden werden.
+
+
+### License
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**, matching QGIS plugin and Processing script licensing requirements. See the [`LICENSE`](LICENSE) file for full terms.
+```
+
